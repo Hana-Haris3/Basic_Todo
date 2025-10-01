@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Satisfy&display=swap" rel="stylesheet">
+</head>
+<style>
+    *{
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+    div{
+        background-color: rgb(114, 95, 95);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 100vh;
+    }
+     button {
+      background-color: #22220f;
+      color: white;                  
+      padding: 12px 24px;            
+      border: none;                 
+      border-radius: 8px;           
+      cursor: pointer;              
+      font-size: 16px;             
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #3b3b19;     
+      transform: scale(1.05);
+    }        
+
+    button:active {
+      transform: scale(0.97)
+    }
+    h1{
+        font-family:Satisfy;
+        font-size: 70px;
+        color: beige;
+        display: inline-block;
+    }
+    h1:hover{
+        color: rgb(75, 52, 52);
+    }
+
+   
+</style>
+<body>
+    <div>
+        <h1>Plan your day!</h1><br>
+        <form action="/todo" method="post">
+        <button type="submit">Start</button>
+        </form>
+    </div>
+</body>
+</html>
